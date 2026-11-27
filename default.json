@@ -100,6 +100,25 @@
       "automerge": true
     },
     {
+      "description": "Patches, digests, pins and lock file maintenance merge themselves once CI passes, after the release age above; majors stay manual",
+      "matchUpdateTypes": [
+        "patch",
+        "digest",
+        "pin",
+        "pinDigest",
+        "lockFileMaintenance"
+      ],
+      "automerge": true
+    },
+    {
+      "description": "Minors merge themselves the same way, except on 0.x versions, where a minor can break",
+      "matchUpdateTypes": [
+        "minor"
+      ],
+      "matchCurrentVersion": "!/^v?0\\./",
+      "automerge": true
+    },
+    {
       "description": "A runtime moves as one exact version across .nvmrc, engines, CI and Dockerfiles",
       "matchDepNames": [
         "node"

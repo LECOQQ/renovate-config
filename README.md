@@ -15,7 +15,7 @@ What it does:
 - runs between 1:00 and 4:00, Paris time, on releases at least three days old;
 - one pull request per ecosystem for non-major updates, one per major update;
 - Node.js and pnpm move as one exact version across `.nvmrc`, `engines`, CI and Dockerfiles;
-- development dependencies merge themselves, by rebase, once CI passes (0.x excluded); everything else waits for review;
+- patches, digests, pins, lock files and minors outside 0.x merge themselves, by rebase, once every check passes; majors, 0.x minors and the runtimes (Node.js, Python, pnpm) wait for review;
 - known vulnerabilities get their own pull requests.
 
 Repositories on GitHub add `github>LECOQQ/renovate-config:github`, which lifts the night-only schedule.
