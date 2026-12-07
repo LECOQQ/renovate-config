@@ -150,6 +150,15 @@
         "docker"
       ],
       "minimumReleaseAgeBehaviour": "timestamp-optional"
+    },
+    {
+      "description": "Digest pins and lock file maintenance carry no release date; with a required timestamp the minimum release age holds them forever, so apply it only when a date is known",
+      "matchUpdateTypes": [
+        "digest",
+        "pinDigest",
+        "lockFileMaintenance"
+      ],
+      "minimumReleaseAgeBehaviour": "timestamp-optional"
     }
   ]
 }
