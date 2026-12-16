@@ -4,6 +4,7 @@
   "schedule": [
     "at any time"
   ],
+  "automergeStrategy": "rebase",
   "lockFileMaintenance": {
     "schedule": [
       "* * * * 1"

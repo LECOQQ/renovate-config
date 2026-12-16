@@ -14,7 +14,7 @@
   "prHourlyLimit": 0,
   "minimumReleaseAge": "3 days",
   "platformAutomerge": false,
-  "automergeStrategy": "rebase",
+  "automergeStrategy": "auto",
   "osvVulnerabilityAlerts": true,
   "lockFileMaintenance": {
     "enabled": true,
