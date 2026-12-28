@@ -160,6 +160,19 @@
         "lockFileMaintenance"
       ],
       "minimumReleaseAgeBehaviour": "timestamp-optional"
+    },
+    {
+      "description": "A project template moves in a pull request of its own, the night after its release, and always waits for review",
+      "matchManagers": [
+        "copier"
+      ],
+      "groupName": "project template",
+      "groupSlug": "project-template",
+      "schedule": [
+        "* 0-4 * * *"
+      ],
+      "minimumReleaseAge": null,
+      "automerge": false
     }
   ]
 }
